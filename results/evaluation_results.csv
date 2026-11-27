@@ -1,0 +1,63 @@
+experiment,run,query_idx,query,alpha,gamma,lambda,num_tracks,set_level_mad,disliked_affinity,intra_playlist_redundancy
+A,Baseline,0,70s acoustic jazz funk,1.0,0.0,0.3,15,,,
+A,Baseline,1,Ambient space synth,1.0,0.0,0.3,15,,,
+A,Baseline,2,High-BPM workout electronic,1.0,0.0,0.3,15,,,
+A,Baseline,3,Lo-fi hip hop chill study beats,1.0,0.0,0.3,15,,,
+A,Baseline,4,Melancholic classical piano solo,1.0,0.0,0.3,15,,,
+A,Baseline,5,Upbeat city pop with female vocals,1.0,0.0,0.3,15,,,
+A,Baseline,6,mathrock with complex rhythm,1.0,0.0,0.3,15,,,
+A,Baseline,7,Dark cinematic orchestral piece,1.0,0.0,0.3,15,,,
+A,Baseline,8,Ethereal dream pop,1.0,0.0,0.3,15,,,
+A,Baseline,9,groovy drum and bass song,1.0,0.0,0.3,15,,,
+A,Baseline,ALL,__aggregated_set__,1.0,0.0,0.3,150,0.9387607497382834,,
+A,Hybrid,0,70s acoustic jazz funk,0.5,0.0,0.3,15,,,
+A,Hybrid,1,Ambient space synth,0.5,0.0,0.3,15,,,
+A,Hybrid,2,High-BPM workout electronic,0.5,0.0,0.3,15,,,
+A,Hybrid,3,Lo-fi hip hop chill study beats,0.5,0.0,0.3,15,,,
+A,Hybrid,4,Melancholic classical piano solo,0.5,0.0,0.3,15,,,
+A,Hybrid,5,Upbeat city pop with female vocals,0.5,0.0,0.3,15,,,
+A,Hybrid,6,mathrock with complex rhythm,0.5,0.0,0.3,15,,,
+A,Hybrid,7,Dark cinematic orchestral piece,0.5,0.0,0.3,15,,,
+A,Hybrid,8,Ethereal dream pop,0.5,0.0,0.3,15,,,
+A,Hybrid,9,groovy drum and bass song,0.5,0.0,0.3,15,,,
+A,Hybrid,ALL,__aggregated_set__,0.5,0.0,0.3,150,0.9014019637806636,,
+B,Positive-Only,0,70s acoustic jazz funk,0.5,0.0,0.3,15,,0.0818939283490181,
+B,Positive-Only,1,Ambient space synth,0.5,0.0,0.3,15,,0.09481745958328247,
+B,Positive-Only,2,High-BPM workout electronic,0.5,0.0,0.3,15,,0.08565500378608704,
+B,Positive-Only,3,Lo-fi hip hop chill study beats,0.5,0.0,0.3,15,,0.09268128126859665,
+B,Positive-Only,4,Melancholic classical piano solo,0.5,0.0,0.3,15,,0.10270874202251434,
+B,Positive-Only,5,Upbeat city pop with female vocals,0.5,0.0,0.3,15,,0.11143825203180313,
+B,Positive-Only,6,mathrock with complex rhythm,0.5,0.0,0.3,15,,0.08857616037130356,
+B,Positive-Only,7,Dark cinematic orchestral piece,0.5,0.0,0.3,15,,0.11122144013643265,
+B,Positive-Only,8,Ethereal dream pop,0.5,0.0,0.3,15,,0.10160097479820251,
+B,Positive-Only,9,groovy drum and bass song,0.5,0.0,0.3,15,,0.08785302191972733,
+B,Contrastive,0,70s acoustic jazz funk,0.5,1.0,0.3,15,,-0.0039575668051838875,
+B,Contrastive,1,Ambient space synth,0.5,1.0,0.3,15,,-0.010473818518221378,
+B,Contrastive,2,High-BPM workout electronic,0.5,1.0,0.3,15,,0.009424627758562565,
+B,Contrastive,3,Lo-fi hip hop chill study beats,0.5,1.0,0.3,15,,0.00848298892378807,
+B,Contrastive,4,Melancholic classical piano solo,0.5,1.0,0.3,15,,-0.004424581304192543,
+B,Contrastive,5,Upbeat city pop with female vocals,0.5,1.0,0.3,15,,0.007200845051556826,
+B,Contrastive,6,mathrock with complex rhythm,0.5,1.0,0.3,15,,0.00868943426758051,
+B,Contrastive,7,Dark cinematic orchestral piece,0.5,1.0,0.3,15,,0.00017962299170903862,
+B,Contrastive,8,Ethereal dream pop,0.5,1.0,0.3,15,,-0.004131062421947718,
+B,Contrastive,9,groovy drum and bass song,0.5,1.0,0.3,15,,-0.009970005601644516,
+C,Greedy,0,70s acoustic jazz funk,0.5,0.0,0.0,15,,,0.0002583399473223835
+C,Greedy,1,Ambient space synth,0.5,0.0,0.0,15,,,-0.0004400634206831455
+C,Greedy,2,High-BPM workout electronic,0.5,0.0,0.0,15,,,0.013196563348174095
+C,Greedy,3,Lo-fi hip hop chill study beats,0.5,0.0,0.0,15,,,0.0020191678777337074
+C,Greedy,4,Melancholic classical piano solo,0.5,0.0,0.0,15,,,0.007664587814360857
+C,Greedy,5,Upbeat city pop with female vocals,0.5,0.0,0.0,15,,,0.00663301395252347
+C,Greedy,6,mathrock with complex rhythm,0.5,0.0,0.0,15,,,0.0021319009829312563
+C,Greedy,7,Dark cinematic orchestral piece,0.5,0.0,0.0,15,,,0.011284150183200836
+C,Greedy,8,Ethereal dream pop,0.5,0.0,0.0,15,,,0.013498476706445217
+C,Greedy,9,groovy drum and bass song,0.5,0.0,0.0,15,,,-0.0029326227959245443
+C,Diverse,0,70s acoustic jazz funk,0.5,0.0,0.4,15,,,-0.0068250554613769054
+C,Diverse,1,Ambient space synth,0.5,0.0,0.4,15,,,-0.0012877467088401318
+C,Diverse,2,High-BPM workout electronic,0.5,0.0,0.4,15,,,0.010651514865458012
+C,Diverse,3,Lo-fi hip hop chill study beats,0.5,0.0,0.4,15,,,-0.0061507499776780605
+C,Diverse,4,Melancholic classical piano solo,0.5,0.0,0.4,15,,,0.01048672292381525
+C,Diverse,5,Upbeat city pop with female vocals,0.5,0.0,0.4,15,,,0.003131923731416464
+C,Diverse,6,mathrock with complex rhythm,0.5,0.0,0.4,15,,,-0.0029011545702815056
+C,Diverse,7,Dark cinematic orchestral piece,0.5,0.0,0.4,15,,,0.011284150183200836
+C,Diverse,8,Ethereal dream pop,0.5,0.0,0.4,15,,,0.005712646991014481
+C,Diverse,9,groovy drum and bass song,0.5,0.0,0.4,15,,,-0.0029326225630939007

@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+
+# Environments
+.env
+.venv/
+venv/
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Datasets and downloaded audio
+/data/
+*.wav
+*.mp3
+*.flac
+
+# Generated indexes, playlists and user histories (regenerable by the pipeline scripts)
+/outputs/
+*.npz

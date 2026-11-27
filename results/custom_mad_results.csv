@@ -1,0 +1,2 @@
+run,alpha,gamma,lambda,num_playlists,playlist_size,candidate_pool_size,entropy_sigma,pref_norm_mode,num_queries,num_tracks_raw,set_level_mad
+MAD-001,0.72,0.5,0.1,3,10,120,0.0,independent_minmax_then_contrastive,10,300,0.7814315070822595
